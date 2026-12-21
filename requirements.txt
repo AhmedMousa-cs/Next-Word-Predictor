@@ -1,0 +1,5 @@
+# Core packages used by Next_word_predictor.ipynb
+tensorflow>=2.16
+numpy>=1.26
+matplotlib>=3.8
+gradio>=4.44

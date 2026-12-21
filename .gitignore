@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Artifacts generated when running the notebook
+*.keras
+*.h5
+*.pickle
+best_model/
+best_model_weights*
+tokenizer.pickle
+config.pickle
+
+# Dataset: download Moby-Dick separately from Project Gutenberg
+Novel - Moby-Dick By Herman Melville.txt
+data/
+
+# Gradio local files / flags
+.gradio/
+flagged/
+
+# Secrets and local config
+.env
+.env.*
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
