@@ -1,0 +1,3 @@
+# Keep the bundled Project Gutenberg text byte-for-byte (no CRLF/LF normalization)
+# so its SHA-256 matches the Project Gutenberg download.
+data/*.txt -text

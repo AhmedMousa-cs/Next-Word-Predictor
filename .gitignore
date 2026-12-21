@@ -21,9 +21,7 @@ best_model_weights*
 tokenizer.pickle
 config.pickle
 
-# Dataset: download Moby-Dick separately from Project Gutenberg
-Novel - Moby-Dick By Herman Melville.txt
-data/
+# (The Moby-Dick dataset is committed under data/.)
 
 # Gradio local files / flags
 .gradio/
